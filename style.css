@@ -1,0 +1,84 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    background: linear-gradient(135deg, #455ec9 0%, #8d53c8 100%);
+    width: 400px;
+    height: 500px;
+    border-radius: 10px;
+    padding: 20px;
+}
+.image{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+img{
+    width:100px;
+    height: 100px;
+    border-radius: 50%;
+    
+}
+.active{
+    background-color: rgb(48, 189, 48);
+    border-radius: 10px;
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: white;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+}
+h3{
+    text-align: center;
+    color: aliceblue;
+    font-size: 20px;
+    margin-top: 5px;
+}
+.socials{
+    display: flex;
+    justify-content: space-around;
+}
+.social{
+     background: linear-gradient(135deg, #9ba2c0 0%, #a084bc 100%);
+     padding: 7px 20px;
+     border-radius: 5px;
+     
+}
+.but{
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+        
+}
+button{
+    padding: 10px 40%;
+    border-radius: 7px;
+    border: none;
+    background: linear-gradient(135deg, #bdc1d3 0%, #bcb4c4 100%);
+
+    
+}
+.dev{
+    margin: 0px;
+    color: rgb(232, 245, 245);
+    
+}
+.passion{
+    color:  rgb(195, 198, 198);
+}
